@@ -1,6 +1,6 @@
 from django.apps import AppConfig
 
 
-class TaskConfig(AppConfig):
+class TaskManagerConfig(AppConfig):
     default_auto_field = 'django.db.models.BigAutoField'
-    name = 'task'
+    name = 'task_manager'

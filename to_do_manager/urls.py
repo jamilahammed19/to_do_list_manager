@@ -1,5 +1,5 @@
 """
-URL configuration for to_do_list_manager project.
+URL configuration for to_do_manager project.
 
 The `urlpatterns` list routes URLs to views. For more information please see:
     https://docs.djangoproject.com/en/5.2/topics/http/urls/
