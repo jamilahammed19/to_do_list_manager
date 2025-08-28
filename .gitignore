@@ -1,0 +1,66 @@
+# Byte-compiled / optimized / compiled files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+
+# Virtual environment
+.venv/
+env/
+venv/
+pipenv/
+
+# Pipenv specific files
+Pipfile.lock
+
+# Django specific files
+*.log
+local_settings.py
+db.sqlite3
+media/  # User uploaded files (if not served from a separate storage)
+static/ # Collected static files (if not served from a separate storage)
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Editor-specific files
+.idea/  # PyCharm
+.vscode/ # VS Code
+*.sublime-project
+*.sublime-workspace
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Other common temporary files
+*~
+*.bak
+*.swp
